@@ -1,0 +1,7 @@
+﻿# krishna-portfolio
+Welcome to My Portfolio CodeBase.
+its a basic portfolio webiste which i will be updating over time.
+Used components:
+ HTML
+ CSS
+ JavaScript
